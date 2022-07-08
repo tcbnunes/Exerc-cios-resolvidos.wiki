@@ -4,7 +4,7 @@ This is a repository with the start of my development career.
 At this case i am resolving an algorithms problem list.
 I've been studying C, but I also will refactor this repository code in Java future applying my news knowledges.
 
-If you still are reading this I want you know than I am so much happy about been talking with you, break the fouth wall for me is the
+If you still are reading this I want you know than I am so much happy about been talking with you, to break the fouth wall for me is the
 easier way to write this kind of text.
 At least we had a good talk, dont we? Haha
 
